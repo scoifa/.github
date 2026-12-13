@@ -31,7 +31,10 @@ to equipment, credentials or private records.
 3. Walk through GitHub organization ownership, Pages source, local console
    and equipment access, deployment configuration, backup access and
    reporting channels. Verify that each incoming operator can use their own
-   account and that recovery instructions work without the outgoing operator.
+   account. Have them recover a checkout from the
+   [public source archive](https://github.com/scoifa/infra/blob/HEAD/docs/source-recovery.md)
+   and locate the separately held records for private configuration, service
+   data and GitHub settings.
 4. Transfer custody of equipment and shared recovery material securely.
    Remove departing operators’ access and review any secrets or tokens
    they could access. Record completion and outstanding access changes.

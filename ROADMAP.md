@@ -10,7 +10,7 @@ students while the infrastructure lab is brought up independently.
 | Student support | A public feedback route, contributor guides and a [session plan](docs/first-session.md) | Run the session and record recurring needs without personal details. |
 | Private lab | Pi 4, 256 GB USB SSD and a booted NixOS install. A [local VM lab](https://github.com/scoifa/infra/blob/HEAD/docs/nixos-lab.md) supports practice on a workstation. | Confirm console access, private management access and a known-good Pi deployment. Rehearse reboot and rollback on the device. |
 | Operator continuity | A handbook and reproducible infrastructure checks | A second maintainer can run checks, publish the site and restore a fixture using the written guides. |
-| Hardware and funding | One owned machine and an intake procedure | Identify a demand-backed use case before taking custody of additional equipment or requesting funding. |
+| Hardware and funding | A Pi lab, an [intake procedure](docs/hardware.md) and a [draft retired desktop loan request](docs/retired-desktop-proposal.md) | Identify a demand-backed use case before taking custody of additional equipment or requesting funding. |
 
 ## Decide whether to pilot a service
 
@@ -29,7 +29,7 @@ who will actually operate it. Review it against the
 and record the exit date before onboarding participants. Any public exposure
 of a private host or service requires explicit approval.
 
-A first candidate is static hosting for a particular group that cannot use
-the self-service path. Shared shell accounts need a separate case for the
-benefit, isolation, access lifecycle and abuse handling. Revisit open needs
+A first candidate is a [publishing pilot for one student society](docs/service-pilot.md).
+Shared shell accounts need a separate case for the benefit, isolation, access
+lifecycle and abuse handling. Revisit open needs
 each semester and close proposals that lack demand or an operator.
