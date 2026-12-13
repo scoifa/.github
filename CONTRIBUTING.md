@@ -23,7 +23,8 @@ Each issue lists what to deliver, the expected effort and any requirements.
 ## Claim or release a task
 
 1. Read the issue and its latest comments. Look for an existing claim, an
-   assignee, the `blocked` label or an unmet prerequisite.
+   assignee or the `blocked` label. Check **Relationships** for any issues
+   that need to finish first.
 2. Comment that you would like to work on the issue and describe what you
    plan to do first. Ask questions in that thread so future contributors can
    see the answer. Wait for a maintainer to confirm the claim if someone else
@@ -33,8 +34,10 @@ Each issue lists what to deliver, the expected effort and any requirements.
    useful work, and ask the maintainer to release the assignment.
 
 Maintainers confirm claims in the thread and assign them when GitHub permits.
-Keep completed work open until the acceptance criteria are met. Use `blocked`
-and the relevant requirement label when work cannot start yet.
+Close an issue when its acceptance criteria are met. When work cannot start,
+use `blocked` and note the prerequisite or required approval or hardware.
+Once all prerequisites are met, clear the blocking labels and add `help wanted`
+if the task is available.
 
 ## Make a first contribution
 
