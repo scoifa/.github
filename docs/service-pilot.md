@@ -47,8 +47,9 @@ guided handover close a confirmed gap in editing, ownership, or continuity.
    Pages settings and grant or remove editor access. If a named officer
    owns the repository, agree how the society can transfer it to the next
    officer. Use separate accounts. Give the second editor the source and
-   update and rollback instructions, then observe them update and recover
-   a rehearsal copy without help from the primary editor or facilitator.
+   the publishing guide’s **Hand over and recover** section. Observe them
+   update and recover a rehearsal copy without help from the primary editor
+   or facilitator.
 4. After two weeks, ask whether the page met the original need and whether
    the society wants to maintain it. Record elapsed time, help needed, the
    independent update and recovery outcomes, and the society’s assessment
@@ -86,3 +87,12 @@ editor ownership is unclear, a privacy concern emerges, or follow-up exceeds
 the time budget. Give the group its source and instructions at the end.
 Evaluate SCOIFA-managed hosting separately if multiple groups report an
 unresolved need that the current tools and guide cannot cover.
+
+## Rehearsal evidence
+
+A dry run with two synthetic editor identities used separate local Git
+checkouts. The second editor updated the starter heading and restored the
+earlier file in a new commit. All three versions served successfully under a
+local project URL, and the restored file matched the original byte for byte.
+GitHub Pages access, deployment and student usefulness remain to be verified
+during the authorized trial.

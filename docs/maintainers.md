@@ -19,6 +19,27 @@ to equipment, credentials or private records.
   after sensitive details have been removed and affected people can be
   contacted appropriately. See [security reporting](../SECURITY.md).
 
+## Review a release
+
+Run the repository’s checks and review changed workflows and lockfiles.
+Confirm that Actions references use complete commit SHAs from their upstream
+repositories. Check that pull requests use read permissions and that Pages
+deployment permissions are confined to the deployment job on `main`. Review
+which files enter the Pages artifact and keep private material outside the
+public checkout. [GitHub Actions secure use](https://docs.github.com/en/actions/reference/security/secure-use)
+
+From the checkout being reviewed, run Gitleaks with redacted output:
+
+```sh
+gitleaks git --redact --log-opts=--all .
+gitleaks dir --redact .
+```
+
+The first command checks committed history across local refs. The second
+checks current files, including uncommitted ones. On a Nix workstation,
+the infrastructure checkout’s `nix shell --inputs-from . nixpkgs#gitleaks`
+provides the scanner from the pinned Nixpkgs revision.
+
 ## Hand over each semester
 
 1. Review the [roadmap](../ROADMAP.md), inventory, active services and expected

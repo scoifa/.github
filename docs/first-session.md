@@ -39,3 +39,6 @@ URLs out of shared notes. File a [website issue](https://github.com/scoifa/websi
 for a concrete guide problem and use the
 [student needs form](https://github.com/scoifa/.github/issues/new?template=student-need.yml)
 for a recurring need. Link follow-up fixes from the [roadmap](../ROADMAP.md).
+
+For the society pilot, also record whether the successor restored a working
+version and what help or approval they needed. See the [pilot plan](service-pilot.md).
