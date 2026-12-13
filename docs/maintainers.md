@@ -19,6 +19,33 @@ to equipment, credentials or private records.
   after sensitive details have been removed and affected people can be
   contacted appropriately. See [security reporting](../SECURITY.md).
 
+## Review a release
+
+For a change spanning repositories, check cross-repository links against
+their default branches. For the foundation release, publish the infrastructure
+source recovery guide before the community handbook that links to it. After
+the website update deploys, open the public publishing guide, download the
+starter and open it offline.
+
+Run the repository’s checks and review changed workflows and lockfiles.
+Confirm that Actions references use complete commit SHAs from their upstream
+repositories. Check that pull requests use read permissions and that Pages
+deployment permissions are confined to the deployment job on `main`. Review
+which files enter the Pages artifact and keep private material outside the
+public checkout. [GitHub Actions secure use](https://docs.github.com/en/actions/reference/security/secure-use)
+
+From the checkout being reviewed, run Gitleaks with redacted output:
+
+```sh
+gitleaks git --redact --log-opts=--all .
+gitleaks dir --redact .
+```
+
+The first command checks committed history across local refs. The second
+checks current files, including uncommitted ones. On a Nix workstation,
+the infrastructure checkout’s `nix shell --inputs-from . nixpkgs#gitleaks`
+provides the scanner from the pinned Nixpkgs revision.
+
 ## Hand over each semester
 
 1. Review the [roadmap](../ROADMAP.md), inventory, active services and expected
@@ -31,7 +58,10 @@ to equipment, credentials or private records.
 3. Walk through GitHub organization ownership, Pages source, local console
    and equipment access, deployment configuration, backup access and
    reporting channels. Verify that each incoming operator can use their own
-   account and that recovery instructions work without the outgoing operator.
+   account. Have them recover a checkout from the
+   [public source archive](https://github.com/scoifa/infra/blob/HEAD/docs/source-recovery.md)
+   and locate the separately held records for private configuration, service
+   data and GitHub settings.
 4. Transfer custody of equipment and shared recovery material securely.
    Remove departing operators’ access and review any secrets or tokens
    they could access. Record completion and outstanding access changes.

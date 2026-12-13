@@ -15,6 +15,7 @@ Visit the [public site](https://scoifa.github.io/website/) or share a
 - [Maintainer handbook](docs/maintainers.md) covers recurring work,
   access and semester handover.
 - [Hardware intake](docs/hardware.md) covers donations and retired devices.
+- [Codex tooling](docs/codex.md) records optional review tools and local hooks.
 - [Privacy](PRIVACY.md) and [security reporting](SECURITY.md) explain how
   to share feedback and report problems safely.
 
