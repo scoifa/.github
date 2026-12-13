@@ -1,0 +1,29 @@
+name: Student computing need
+description: Tell SCOIFA which computing task you need help with.
+body:
+  - type: markdown
+    attributes:
+      value: >
+        This issue is public. Leave out student IDs, contact details, private
+        coursework, credentials and campus network details.
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and who would use the result in general terms.
+    validations:
+      required: true
+  - type: textarea
+    id: current-approach
+    attributes:
+      label: What have you tried so far?
+      description: Tell us what works and where you need help.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a useful outcome look like?
+      description: Give an example and mention constraints such as cost, access or time.
+    validations:
+      required: true

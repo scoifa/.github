@@ -17,17 +17,15 @@ has no role as an official college service.
 - **Protect people and their data.** Limit access, collect as little data as
   possible, and keep credentials private.
 
-## Initial roadmap
+## Use SCOIFA
 
-1. Publish the organization profile, infrastructure scaffold and website
-   source.
-2. Identify and commission `node-01` on a private management network. Test
-   recovery and document what another operator needs to take over.
-3. Pilot static site hosting. Explore shared shell access and student-run
-   workshops once operators and access policies are in place.
+Read our [project publishing guide](https://scoifa.github.io/website/publish/)
+to publish a page for your project, club or portfolio under your own GitHub
+account. The [roadmap](https://github.com/scoifa/.github/blob/HEAD/ROADMAP.md)
+tracks student needs, service readiness and lab commissioning.
 
-Hosting and shell access are planned. This profile does not advertise any
-operational computing service.
+We’re collecting feedback on whether students need managed hosting or other
+computing resources. SCOIFA-managed hosting and Linux accounts are unavailable.
 
 ## Get involved
 
@@ -36,6 +34,8 @@ and [code of conduct](https://github.com/scoifa/.github/blob/HEAD/CODE_OF_CONDUC
 A documentation fix, accessibility check, or question about the setup is a
 good first contribution.
 
+- [Share a student computing need](https://github.com/scoifa/.github/issues/new?template=student-need.yml)
+  to help us choose what to work on.
 - [Infrastructure](https://github.com/scoifa/infra) contains the NixOS flake and
   operator guides.
 - [Website](https://github.com/scoifa/website) contains the static site source.
