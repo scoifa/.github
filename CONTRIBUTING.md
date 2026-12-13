@@ -5,6 +5,40 @@ the website with a keyboard or screen reader, or propose a change to how we
 run the collective. Follow the [Code of Conduct](CODE_OF_CONDUCT.md) in all
 project spaces.
 
+## Find an issue
+
+Start with the [good first issues](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22+-label%3Ablocked&type=issues)
+or browse [all unassigned tasks ready to claim](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22help+wanted%22+-label%3Ablocked&type=issues).
+Each issue lists what to deliver, the expected effort and any requirements.
+
+| Interest | Where to start |
+| --- | --- |
+| New to open source | Try the [browser checks below](#make-a-first-contribution) or pick a good first issue. |
+| Linux and infrastructure | [Infrastructure issues](https://github.com/scoifa/infra/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover local labs, NixOS checks and recovery. |
+| Web development | [Website issues](https://github.com/scoifa/website/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover the public site and publishing guide. [Services issues](https://github.com/scoifa/services/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover local experiments. |
+| Teaching | [Workshop issues](https://github.com/scoifa/workshops/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) welcome exercise writers and testers. |
+| Design | [Accessibility issues](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3Aaccessibility+-label%3Ablocked&type=issues) are a starting point for design and usability work. |
+| Community organizing | [Community issues](https://github.com/scoifa/.github/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover onboarding, pilots and handovers. |
+
+## Claim or release a task
+
+1. Read the issue and its latest comments. Look for an existing claim, an
+   assignee or the `blocked` label. Check **Relationships** for any issues
+   that need to finish first.
+2. Comment that you would like to work on the issue and describe what you
+   plan to do first. Ask questions in that thread so future contributors can
+   see the answer. Wait for a maintainer to confirm the claim if someone else
+   is working on it or the scope is unclear.
+3. Link your [pull request](#submit-changes) from the issue when it is ready
+   for review. If you cannot finish, comment with what you learned, link any
+   useful work, and ask the maintainer to release the assignment.
+
+Maintainers confirm claims in the thread and assign them when GitHub permits.
+Close an issue when its acceptance criteria are met. When work cannot start,
+use `blocked` and note the prerequisite or required approval or hardware.
+Once all prerequisites are met, clear the blocking labels and add `help wanted`
+if the task is available.
+
 ## Make a first contribution
 
 Try either of these checks with a browser.

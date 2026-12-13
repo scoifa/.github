@@ -23,8 +23,9 @@ Visit the [public site](https://scoifa.github.io/website/) or share a
 
 Read the [contribution guide](CONTRIBUTING.md) and
 [code of conduct](CODE_OF_CONDUCT.md). Propose changes to this repository for
-community documentation. Use [infra](https://github.com/scoifa/infra) or
-[website](https://github.com/scoifa/website) for project changes.
+community documentation. The [issue index](CONTRIBUTING.md#find-an-issue)
+points to work in infrastructure, web development, teaching, design,
+service experiments and community organizing.
 
 ## License
 
