@@ -10,8 +10,8 @@ use a sample with no personal or coursework data while they learn.
 - Open the [project publishing guide](https://scoifa.github.io/website/publish/)
   and check that it loads. Test the link from a phone if possible.
 - Ask participants to bring a browser and use a GitHub account they control.
-  Anyone who prefers to keep their work private can follow the
-  [local web server lab](https://github.com/scoifa/infra/blob/HEAD/docs/first-lab.md).
+  Participants who want a browser-only exercise can try the
+  [first contribution checks](../CONTRIBUTING.md#make-a-first-contribution).
 - Set aside about 35 minutes. Preparing an account can take longer than
   editing the page, so let participants complete the guide at their own pace.
 

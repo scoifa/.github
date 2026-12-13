@@ -7,9 +7,34 @@ project spaces.
 
 ## Make a first contribution
 
-- Follow the [project publishing guide](https://scoifa.github.io/website/publish/)
-  or preview it locally from the [website repository](https://github.com/scoifa/website).
-  Open an issue if a step is unclear or a link is broken.
+Try either of these checks with a browser.
+
+### Check the publishing guide with a keyboard
+
+Open the [project publishing guide](https://scoifa.github.io/website/publish/)
+and press Tab before clicking the page. **Skip to content** should appear
+first. Press Enter to move to the main content, then use Tab and Shift+Tab
+to move through the page. The focused item should stay visible.
+
+### Check the one-file project starter
+
+Ask a maintainer for the starter file, or use **Download index.html** if
+your copy of the publishing guide offers it. Open the file in your browser.
+The sample title **Campus Tree Guide** and page styling should load.
+Choose **Try the project**. The address should end in `#try` and the
+**Try it** section should be visible. Try it in a narrow browser window
+or on a phone if you can.
+
+### Share a result
+
+For a problem, check [website issues](https://github.com/scoifa/website/issues)
+for an existing report. Use the check name as the issue title and include the
+page, browser, steps, expected result, and what happened. Share successful
+checks with the session facilitator. Keep account names and other personal
+details out of public notes.
+
+### Explore the lab and roadmap
+
 - Read the [roadmap](ROADMAP.md). Use the
   [student needs form](https://github.com/scoifa/.github/issues/new?template=student-need.yml)
   to describe a computing task you or your classmates struggle with.

@@ -24,8 +24,9 @@ to publish a page for your project, club or portfolio under your own GitHub
 account. The [roadmap](https://github.com/scoifa/.github/blob/HEAD/ROADMAP.md)
 tracks student needs, service readiness and lab commissioning.
 
-We’re collecting feedback on whether students need managed hosting or other
-computing resources. SCOIFA-managed hosting and Linux accounts are unavailable.
+Our proposed pilot would help two editors from one student society publish
+and hand over a page on GitHub Pages. We’re collecting feedback on other
+computing needs, including managed hosting and shared Linux accounts.
 
 ## Get involved
 
