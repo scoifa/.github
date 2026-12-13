@@ -17,6 +17,8 @@ session to discover newly installed skills. The bundled Ponytail hooks
 and the community repository’s [local hooks](../.codex/hooks.json)
 are subject to Codex’s built-in `/hooks` review. The community hooks read
 the roadmap, check obvious command patterns and report local state.
+After an edit, the post-tool hook checks the staged and unstaged diffs and
+points to the relevant Git command when a check reports a finding or fails.
 Use them alongside the project’s approval and permission rules.
 [Codex plugin documentation](https://learn.chatgpt.com/docs/plugins) ·
 [Codex hook review](https://learn.chatgpt.com/docs/hooks#review-and-trust-hooks)

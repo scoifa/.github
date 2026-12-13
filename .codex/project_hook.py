@@ -66,8 +66,14 @@ def main(event, payload):
                     "permissionDecisionReason": "SCOIFA policy flags an explicit disk write, force push, or credential path.",
                 }
             }
-    if event == "PostToolUse" and git("diff", "--check").returncode:
-        return context(event, "Run git diff --check and inspect the whitespace finding.")
+    if event == "PostToolUse":
+        for args in (("diff", "--check"), ("diff", "--cached", "--check")):
+            result = git(*args)
+            command = "git " + " ".join(args)
+            if result.returncode == 2 and result.stdout:
+                return context(event, f"Run {command} to inspect the diff check findings.")
+            if result.returncode:
+                return context(event, f"{command} could not finish. Check the Git error locally.")
     if event == "PreCompact":
         return {"systemMessage": "Preserve the current objective, decisions, exact test results, blockers and next action. Use ROADMAP.md and DECISIONS.md for durable project context."}
     if event == "SubagentStop":
