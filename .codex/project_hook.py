@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+REPORT_FIELDS = ("Findings", "Files changed", "Validation", "Unresolved issues")
 DESTRUCTIVE = re.compile(
     r"^\s*(?:mkfs(?:\.\w+)?|diskpart(?:\.exe)?|format-volume|clear-disk)\b"
     r"|^\s*dd\b[^;\n]*\bof=/dev/"
@@ -25,6 +26,29 @@ def git(*args):
 
 def context(event, message):
     return {"hookSpecificOutput": {"hookEventName": event, "additionalContext": message}}
+
+
+def review_handoff(payload):
+    message = payload.get("last_assistant_message")
+    lines = message.splitlines() if isinstance(message, str) else ()
+    present = set()
+    for line in lines:
+        label, separator, details = line.lstrip(" \t#*-_").partition(":")
+        if separator and details.strip(" \t*_"):
+            present.add(label.strip(" \t*_").casefold())
+
+    missing = ", ".join(field for field in REPORT_FIELDS if field.casefold() not in present)
+    if not missing:
+        return {}
+    if payload.get("stop_hook_active"):
+        return {"systemMessage": f"Ask the reviewer to report {missing} before integration."}
+    return {
+        "decision": "block",
+        "reason": (
+            f"Add {missing} to the reviewer handoff and return the full report. "
+            "Use one labeled line per field and write None where applicable."
+        ),
+    }
 
 
 def main(event, payload):
@@ -46,8 +70,8 @@ def main(event, payload):
         return context(event, "Run git diff --check and inspect the whitespace finding.")
     if event == "PreCompact":
         return {"systemMessage": "Preserve the current objective, decisions, exact test results, blockers and next action. Use ROADMAP.md and DECISIONS.md for durable project context."}
-    if event == "SubagentStop" and not payload.get("last_assistant_message"):
-        return {"systemMessage": "Collect the subagent’s findings, changed files, verification and open issues before integration."}
+    if event == "SubagentStop":
+        return review_handoff(payload)
     if event == "Stop":
         status = git("status", "--short")
         if status.stdout.strip():

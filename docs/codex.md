@@ -21,6 +21,12 @@ Use them alongside the project’s approval and permission rules.
 [Codex plugin documentation](https://learn.chatgpt.com/docs/plugins) ·
 [Codex hook review](https://learn.chatgpt.com/docs/hooks#review-and-trust-hooks)
 
+The three local reviewer profiles use the [four-field handoff](../AGENTS.md).
+Once trusted, the subagent stop hook requests one revision for missing fields.
+It flags any remaining gap for the maintainer. Run the handler tests with
+`python -B -m unittest discover -s .codex`.
+[Codex subagent stop hook](https://learn.chatgpt.com/docs/hooks#subagentstop)
+
 Use the existing GitHub integration when account access is authorized, and
 public Git and upstream documentation for unauthenticated inspection.
 Browser checks can use a fresh local Playwright browser context. Context7

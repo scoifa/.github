@@ -14,7 +14,7 @@
       {"hooks": [{"type": "command", "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/project_hook.py\" PreCompact", "commandWindows": "python \"$((git rev-parse --show-toplevel).Trim())/.codex/project_hook.py\" PreCompact", "timeout": 5}]}
     ],
     "SubagentStop": [
-      {"hooks": [{"type": "command", "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/project_hook.py\" SubagentStop", "commandWindows": "python \"$((git rev-parse --show-toplevel).Trim())/.codex/project_hook.py\" SubagentStop", "timeout": 5}]}
+      {"matcher": "^(architect|quality-reviewer|security-reviewer)$", "hooks": [{"type": "command", "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/project_hook.py\" SubagentStop", "commandWindows": "python \"$((git rev-parse --show-toplevel).Trim())/.codex/project_hook.py\" SubagentStop", "timeout": 5}]}
     ],
     "Stop": [
       {"hooks": [{"type": "command", "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/project_hook.py\" Stop", "commandWindows": "python \"$((git rev-parse --show-toplevel).Trim())/.codex/project_hook.py\" Stop", "timeout": 5}]}
