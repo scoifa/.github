@@ -1,0 +1,23 @@
+{
+  "description": "SCOIFA community repository checks",
+  "hooks": {
+    "SessionStart": [
+      {"matcher": "startup|resume", "hooks": [{"type": "command", "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/project_hook.py\" SessionStart", "commandWindows": "python \"$((git rev-parse --show-toplevel).Trim())/.codex/project_hook.py\" SessionStart", "timeout": 5}]}
+    ],
+    "PreToolUse": [
+      {"matcher": "^Bash$", "hooks": [{"type": "command", "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/project_hook.py\" PreToolUse", "commandWindows": "python \"$((git rev-parse --show-toplevel).Trim())/.codex/project_hook.py\" PreToolUse", "timeout": 5}]}
+    ],
+    "PostToolUse": [
+      {"matcher": "^(apply_patch|Edit|Write)$", "hooks": [{"type": "command", "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/project_hook.py\" PostToolUse", "commandWindows": "python \"$((git rev-parse --show-toplevel).Trim())/.codex/project_hook.py\" PostToolUse", "timeout": 5}]}
+    ],
+    "PreCompact": [
+      {"hooks": [{"type": "command", "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/project_hook.py\" PreCompact", "commandWindows": "python \"$((git rev-parse --show-toplevel).Trim())/.codex/project_hook.py\" PreCompact", "timeout": 5}]}
+    ],
+    "SubagentStop": [
+      {"hooks": [{"type": "command", "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/project_hook.py\" SubagentStop", "commandWindows": "python \"$((git rev-parse --show-toplevel).Trim())/.codex/project_hook.py\" SubagentStop", "timeout": 5}]}
+    ],
+    "Stop": [
+      {"hooks": [{"type": "command", "command": "python3 \"$(git rev-parse --show-toplevel)/.codex/project_hook.py\" Stop", "commandWindows": "python \"$((git rev-parse --show-toplevel).Trim())/.codex/project_hook.py\" Stop", "timeout": 5}]}
+    ]
+  }
+}
