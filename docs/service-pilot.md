@@ -47,9 +47,10 @@ guided handover close a confirmed gap in editing, ownership, or continuity.
    Pages settings and grant or remove editor access. If a named officer
    owns the repository, agree how the society can transfer it to the next
    officer. Use separate accounts. Give the second editor the source and
-   the publishing guide’s **Hand over and recover** section. Observe them
-   update and recover a rehearsal copy without help from the primary editor
-   or facilitator.
+   the publishing guide’s **Hand over and recover** section. Agree on a
+   harmless edit and a known-good version. Observe the second editor make
+   the edit and recover the prior version without help. Rehearse with
+   sample content first and repeat the check on the authorized trial site.
 4. After two weeks, ask whether the page met the original need and whether
    the society wants to maintain it. Record elapsed time, help needed, the
    independent update and recovery outcomes, and the society’s assessment
@@ -80,13 +81,27 @@ the owner can export the source and disable publishing. SCOIFA’s
 facilitator helps with the first session and the handover rehearsal.
 [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
 
-Continue with the same scope if the initial need is confirmed, both editors
-can use the written instructions, the page serves the group’s stated
-purpose, and the second editor can update and recover it. Pause if use or
-editor ownership is unclear, a privacy concern emerges, or follow-up exceeds
-the time budget. Give the group its source and instructions at the end.
-Evaluate SCOIFA-managed hosting separately if multiple groups report an
-unresolved need that the current tools and guide cannot cover.
+## Acceptance criteria
+
+Record each outcome in the [session notes](first-session.md#capture-results).
+Continue at the same scope when all five checks are met.
+
+- The society identifies a publishing or handover gap in its current method
+  and states how it will judge the new page’s usefulness.
+- A repository owner and two editors agree who approves content and manages
+  access. The page uses approved public material and opens in a signed-out browser.
+- The second editor publishes an update and restores a known-good version using
+  their own account and the written guide, without help. The facilitator
+  observes both results on the authorized trial site.
+- At the two-week follow-up, the society reports that the page met its original
+  success measure and identifies who will maintain it next.
+- Support fits the agreed time budget and any privacy concerns are resolved.
+
+Use the society’s existing option when it meets the need. Revise the guide
+and repeat a failed task if the instructions were unclear. Pause publication
+if access, approval or privacy needs are unresolved. Give the society its
+source and handover instructions at the end. Evaluate SCOIFA-managed hosting
+separately if multiple groups report a need the current tools cannot cover.
 
 ## Rehearsal evidence
 

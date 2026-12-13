@@ -15,6 +15,14 @@ use a sample with no personal or coursework data while they learn.
 - Set aside about 35 minutes. Preparing an account can take longer than
   editing the page, so let participants complete the guide at their own pace.
 
+For the society pilot, use the [draft invitation](pilot-invitation.md) once
+the founder approves recruitment. Ask the society to bring one public page
+idea and two editors with separate accounts. Have the society confirm who
+owns the repository, grants access and approves content. The facilitator
+can demonstrate with sample text until publication is approved. If the
+public guide has yet to include the download, use
+`public/publish/starter/index.html` from the reviewed website checkout.
+
 ## In the session
 
 1. Ask each student what page would help them and where they would share it.
@@ -41,4 +49,22 @@ for a concrete guide problem and use the
 for a recurring need. Link follow-up fixes from the [roadmap](../ROADMAP.md).
 
 For the society pilot, also record whether the successor restored a working
-version and what help or approval they needed. See the [pilot plan](service-pilot.md).
+version and what help or approval they needed. Use the record below for each
+pilot round. Mark a step **not attempted** when access or approval is pending.
+
+| Task | Result | Minutes and help needed |
+| --- | --- | --- |
+| Current publishing and handover method | | |
+| What the society wants the page to achieve | | |
+| Publish and verify the page in a signed-out browser | | |
+| Second editor independently publishes and verifies an update | | |
+| Second editor independently restores and verifies a known-good version | | |
+| Two-week follow-up against the society’s original success measure | | |
+
+Ask both editors what they would do next time without the facilitator and
+which step they would change in the guide. Keep these notes free of names,
+account handles and page URLs. Keep repository and access details with the
+society’s own handover record. Use an approved private channel for sensitive
+feedback and share only recurring needs or anonymized steps publicly. Use the
+[pilot acceptance criteria](service-pilot.md#acceptance-criteria) to record
+whether to continue, revise or stop, and who owns the next step.
