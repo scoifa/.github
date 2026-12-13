@@ -21,6 +21,12 @@ to equipment, credentials or private records.
 
 ## Review a release
 
+For a change spanning repositories, check cross-repository links against
+their default branches. For the foundation release, publish the infrastructure
+source recovery guide before the community handbook that links to it. After
+the website update deploys, open the public publishing guide, download the
+starter and open it offline.
+
 Run the repository’s checks and review changed workflows and lockfiles.
 Confirm that Actions references use complete commit SHAs from their upstream
 repositories. Check that pull requests use read permissions and that Pages
