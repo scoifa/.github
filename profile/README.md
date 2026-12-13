@@ -30,15 +30,18 @@ computing needs, including managed hosting and shared Linux accounts.
 
 ## Get involved
 
-Read the [contribution guide](https://github.com/scoifa/.github/blob/HEAD/CONTRIBUTING.md)
-and [code of conduct](https://github.com/scoifa/.github/blob/HEAD/CODE_OF_CONDUCT.md).
-A documentation fix, accessibility check, or question about the setup is a
-good first contribution.
+Browse the [good first issues](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22+-label%3Ablocked&type=issues).
+The [contribution guide](https://github.com/scoifa/.github/blob/HEAD/CONTRIBUTING.md#find-an-issue)
+has ways in for first-time contributors, Linux learners, web developers,
+teachers, designers and community organizers. See the
+[code of conduct](https://github.com/scoifa/.github/blob/HEAD/CODE_OF_CONDUCT.md).
 
 - [Share a student computing need](https://github.com/scoifa/.github/issues/new?template=student-need.yml)
   to help us choose what to work on.
 - [Infrastructure](https://github.com/scoifa/infra) contains the NixOS flake and
   operator guides.
 - [Website](https://github.com/scoifa/website) contains the static site source.
+- [Workshops](https://github.com/scoifa/workshops) is for computing exercises students can run on their own machines.
+- [Services](https://github.com/scoifa/services) is for local experiments and service proposals.
 - [Community](https://github.com/scoifa/.github) contains the shared policies
   and organization profile.
