@@ -30,3 +30,13 @@ and put reusable policy, examples and checks in the public flake. Commission
 management access on an authorized private link with console recovery.
 Campus connectivity is a separate decision that requires campus approval
 and an authorized network access method.
+
+## 004 · Practice NixOS operations in a local VM
+
+Accepted 2026-12-13. The [NixOS VM lab](https://github.com/scoifa/infra/blob/HEAD/docs/nixos-lab.md)
+gives volunteers a way to boot a pinned configuration, check a service,
+and practice returning to a known-good build on an x86-64 Linux workstation.
+It reuses the shared host defaults and runs without a network card or
+persistent guest storage. The VM is a teaching environment. Pi boot,
+storage and management networking still need a console rehearsal on the
+actual device.

@@ -23,8 +23,10 @@ to equipment, credentials or private records.
 
 1. Review the [roadmap](../ROADMAP.md), inventory, active services and expected
    costs. Identify work the incoming team can actually support.
-2. Have the incoming maintainer publish or revert a small public site change,
-   run infrastructure CI locally or on GitHub, and rehearse an
+2. Have the incoming maintainer publish or revert a small public site change
+   and run the infrastructure checks. Practice a configuration change and
+   recovery with the [NixOS VM lab](https://github.com/scoifa/infra/blob/HEAD/docs/nixos-lab.md)
+   or a private host with console access. Rehearse an
    [encrypted restore](https://github.com/scoifa/infra/blob/HEAD/docs/backups.md).
 3. Walk through GitHub organization ownership, Pages source, local console
    and equipment access, deployment configuration, backup access and

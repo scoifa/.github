@@ -7,8 +7,8 @@ students while the infrastructure lab is brought up independently.
 | Work | What exists | Evidence needed to advance |
 | --- | --- | --- |
 | Public site and guide | Static site, a browser-based GitHub Pages guide, and a public student needs form | Two students new to Pages can publish and verify a project site. Fix common problems or document them in the guide. |
-| Student support | A public feedback route and contributor guides | Record recurring needs without personal details. Run a small project-publishing walkthrough when a volunteer and participants are available. |
-| Private lab | Pi 4, 256 GB USB SSD and a booted NixOS install | Confirm console access, private management access and a known-good deployment. Rehearse reboot and rollback. |
+| Student support | A public feedback route, contributor guides and a [session plan](docs/first-session.md) | Run the session and record recurring needs without personal details. |
+| Private lab | Pi 4, 256 GB USB SSD and a booted NixOS install. A [local VM lab](https://github.com/scoifa/infra/blob/HEAD/docs/nixos-lab.md) supports practice on a workstation. | Confirm console access, private management access and a known-good Pi deployment. Rehearse reboot and rollback on the device. |
 | Operator continuity | A handbook and reproducible infrastructure checks | A second maintainer can run checks, publish the site and restore a fixture using the written guides. |
 | Hardware and funding | One owned machine and an intake procedure | Identify a demand-backed use case before taking custody of additional equipment or requesting funding. |
 
