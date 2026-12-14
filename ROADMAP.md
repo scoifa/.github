@@ -8,7 +8,8 @@ students while the infrastructure lab is brought up independently.
 | --- | --- | --- |
 | Public site and guide | Static site, a browser-based GitHub Pages guide, and a public student needs form | Two students new to Pages can publish and verify a project site. Fix common problems or document them in the guide. |
 | Student support | A public feedback route, contributor guides and a [session plan](docs/first-session.md) | Run the session and record recurring needs without personal details. |
-| Private lab | Pi 4, 256 GB USB SSD and a booted NixOS install. A [local VM lab](https://github.com/scoifa/infra/blob/HEAD/docs/nixos-lab.md) supports practice on a workstation. | Confirm console access, private management access and a known-good Pi deployment. Rehearse reboot and rollback on the device. |
+| Local platform | A [disposable K3s cluster](https://github.com/scoifa/cluster) runs the Go status service and an approved synthetic static site. Contributors can rehearse publication and rollback locally. | Use the rehearsal to evaluate a real student need before proposing a managed pilot. |
+| Private lab | Pi 4, 256 GB USB SSD and a booted NixOS install. [Node provisioning](https://github.com/scoifa/infra/blob/HEAD/docs/node-provisioning.md) has an ARM64 template, image checks and disposable VM rehearsals. | Confirm console access, private management access and a known-good Pi deployment. Rehearse reboot and rollback on the device. |
 | Operator continuity | A handbook and reproducible infrastructure checks | A second maintainer can run checks, publish the site and restore a fixture using the written guides. |
 | Hardware and funding | A Pi lab, an [intake procedure](docs/hardware.md) and a [draft retired desktop loan request](docs/retired-desktop-proposal.md) | Identify a demand-backed use case before taking custody of additional equipment or requesting funding. |
 

@@ -28,6 +28,11 @@ Our proposed pilot would help two editors from one student society publish
 and hand over a page on GitHub Pages. We’re collecting feedback on other
 computing needs, including managed hosting and shared Linux accounts.
 
+The [local development cluster](https://github.com/scoifa/cluster) runs the
+status service and an approved synthetic student site on a contributor's own
+workstation. The Raspberry Pi still needs a private operator and recovery
+rehearsal on the device.
+
 ## Get involved
 
 Browse the [good first issues](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22+-label%3Ablocked&type=issues).
@@ -38,10 +43,15 @@ teachers, designers and community organizers. See the
 
 - [Share a student computing need](https://github.com/scoifa/.github/issues/new?template=student-need.yml)
   to help us choose what to work on.
-- [Infrastructure](https://github.com/scoifa/infra) contains the NixOS flake and
-  operator guides.
+- [Infrastructure](https://github.com/scoifa/infra) owns NixOS host
+  configuration, K3s installation and node commissioning.
+- [Cluster](https://github.com/scoifa/cluster) owns Kubernetes workloads,
+  deployment overlays, access policies and the local recovery rehearsal.
+- [Command-line toolkit](https://github.com/scoifa/scoifactl) owns the
+  independently built toolkit for provisioning and read-only inspection.
 - [Website](https://github.com/scoifa/website) contains the static site source.
 - [Workshops](https://github.com/scoifa/workshops) is for computing exercises students can run on their own machines.
-- [Services](https://github.com/scoifa/services) is for local experiments and service proposals.
+- [Services](https://github.com/scoifa/services) owns the Go applications,
+  application tests and container image builds.
 - [Community](https://github.com/scoifa/.github) contains the shared policies
   and organization profile.

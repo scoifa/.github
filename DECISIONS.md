@@ -40,3 +40,19 @@ It reuses the shared host defaults and runs without a network card or
 persistent guest storage. The VM is a teaching environment. Pi boot,
 storage and management networking still need a console rehearsal on the
 actual device.
+
+## 005 · Separate host, application, cluster and CLI ownership
+
+Accepted 2026-12-14. [Infra](https://github.com/scoifa/infra) owns NixOS hosts
+and K3s installation. [Services](https://github.com/scoifa/services) owns Go
+applications, their tests and container builds. [Cluster](https://github.com/scoifa/cluster)
+owns Kubernetes manifests, access policies and local integration tests.
+[Scoifactl](https://github.com/scoifa/scoifactl) has its own pinned build and
+keeps the existing infrastructure flake entry point available through a
+dependency on that build.
+
+Use a loopback-only development cluster to test approved static revisions,
+rollout and rollback with synthetic data. The operator approves and packages
+content before the cluster maintainer deploys it. Raspberry Pi deployment
+requires private operator access, a console recovery rehearsal and explicit
+approval.
