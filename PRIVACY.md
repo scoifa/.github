@@ -1,6 +1,9 @@
 # SCOIFA privacy notice
 
-The public SCOIFA site has no analytics, accounts or forms of its own.
+The public SCOIFA site has no analytics or accounts of its own. The project
+page builder processes edits in your browser and creates the downloadable
+file on your device. The text stays on your device until you choose to share
+it.
 GitHub Pages hosts it and GitHub records visitor IP addresses for its
 security purposes. GitHub also handles repository activity. See
 [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
