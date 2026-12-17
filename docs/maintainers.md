@@ -14,8 +14,13 @@ to equipment, credentials or private records.
 - Use the [student needs triage guide](student-need-triage.md) to answer and
   group reports. Use the [project update template](project-update.md) when
   sharing shipped work and observed results.
+- Use the [community check-in format](community-meeting.md) to record next
+  steps and the [service decision guide](service-decisions.md) when a need
+  requires a pilot review.
+- Use the [recruitment kit](recruitment-kit.md) for reviewed contributor
+  outreach and a first-task walkthrough.
 - Use named GitHub accounts with two-factor authentication and give each
-  contributor the minimum access their role needs. Keep local recovery codes,
+  contributor the [minimum access their role needs](github-access.md). Keep local recovery codes,
   physical access details, access lists and secret locations private.
 - For an incident, record the affected service, timeline, containment,
   recovery and follow-up in a private record. Make a public summary only
