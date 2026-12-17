@@ -47,7 +47,8 @@ if the task is available.
 
 ## Make a first contribution
 
-Try either of these checks with a browser.
+Try either of these checks with a browser. If you are helping a group get
+started, use the [first contribution session](docs/first-contribution-session.md).
 
 ### Check the publishing guide with a keyboard
 
