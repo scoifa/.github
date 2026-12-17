@@ -11,6 +11,9 @@ to equipment, credentials or private records.
   checks. Use a public issue for changes to shared plans and a pull request
   for reviewable changes. Capture decisions that affect ongoing operations
   in the [decision record](../DECISIONS.md).
+- Use the [student needs triage guide](student-need-triage.md) to answer and
+  group reports. Use the [project update template](project-update.md) when
+  sharing shipped work and observed results.
 - Use named GitHub accounts with two-factor authentication and give each
   contributor the minimum access their role needs. Keep local recovery codes,
   physical access details, access lists and secret locations private.
