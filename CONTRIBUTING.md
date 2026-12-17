@@ -8,17 +8,23 @@ project spaces.
 ## Find an issue
 
 Start with the [good first issues](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22+-label%3Ablocked&type=issues)
-or browse [all unassigned tasks ready to claim](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22help+wanted%22+-label%3Ablocked&type=issues).
+or browse [unassigned issues marked `help wanted`](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22help+wanted%22+-label%3Ablocked&type=issues).
 Each issue lists what to deliver, the expected effort and any requirements.
 
 | Interest | Where to start |
 | --- | --- |
 | New to open source | Try the [browser checks below](#make-a-first-contribution) or pick a good first issue. |
-| Linux and infrastructure | [Infrastructure issues](https://github.com/scoifa/infra/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover local labs, NixOS checks and recovery. |
+| Linux and infrastructure | [Infrastructure issues](https://github.com/scoifa/infra/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover local labs, NixOS checks and recovery. [Cluster issues](https://github.com/scoifa/cluster/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover Kubernetes workloads and local rehearsals. |
+| Command-line tooling | [scoifactl issues](https://github.com/scoifa/scoifactl/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover the Go CLI, diagnostics and shell integration. |
 | Web development | [Website issues](https://github.com/scoifa/website/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover the public site and publishing guide. [Services issues](https://github.com/scoifa/services/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover local experiments. |
 | Teaching | [Workshop issues](https://github.com/scoifa/workshops/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) welcome exercise writers and testers. |
 | Design | [Accessibility issues](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3Aaccessibility+-label%3Ablocked&type=issues) are a starting point for design and usability work. |
 | Community organizing | [Community issues](https://github.com/scoifa/.github/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover onboarding, pilots and handovers. |
+
+To propose new work, search for a related issue or pull request, then open an
+issue in the [repository that owns the work](profile/README.md#get-involved).
+Describe the problem, the smallest useful change, and how to verify it. For a
+student computing need, use the [student needs form](https://github.com/scoifa/.github/issues/new?template=student-need.yml).
 
 ## Claim or release a task
 
