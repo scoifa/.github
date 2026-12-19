@@ -56,3 +56,9 @@ rollout and rollback with synthetic data. The operator approves and packages
 content before the cluster maintainer deploys it. Raspberry Pi deployment
 requires private operator access, a console recovery rehearsal and explicit
 approval.
+
+[Discord](https://github.com/scoifa/discord) owns the Shaky community
+application and Whacky guild provisioner. The Discord repository contains
+their deployment and recovery runbooks. Infra retains responsibility for
+the NixOS host and operator access. The public website links to the owning
+repositories through the [documentation hub](https://scoifa.github.io/website/docs/).

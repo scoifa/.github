@@ -2,9 +2,9 @@
 
 SCOIFA is an independent student-run open-source computing collective inspired
 by [UC Berkeley's Open Computing Facility](https://www.ocf.berkeley.edu/).
-Our mission is to make computing infrastructure easier for students to learn,
-use, and operate together. SCOIFA is an independent student initiative and
-has no role as an official college service.
+Students learn through workshops and projects, contribute to open source,
+enter competitions, explore research, and operate infrastructure together.
+SCOIFA operates independently of the college.
 
 ## Principles
 
@@ -19,7 +19,8 @@ has no role as an official college service.
 
 ## Use SCOIFA
 
-Read our [project publishing guide](https://scoifa.github.io/website/publish/)
+Explore the [community](https://scoifa.github.io/website/community/) and
+[documentation hub](https://scoifa.github.io/website/docs/). Read our [project publishing guide](https://scoifa.github.io/website/publish/)
 to publish a page for your project, club or portfolio under your own GitHub
 account. The [roadmap](https://github.com/scoifa/.github/blob/HEAD/ROADMAP.md)
 tracks student needs, service readiness and lab commissioning.
@@ -30,8 +31,8 @@ computing needs, including managed hosting and shared Linux accounts.
 
 The [local development cluster](https://github.com/scoifa/cluster) runs the
 status service and an approved synthetic student site on a contributor's own
-workstation. The Raspberry Pi still needs a private operator and recovery
-rehearsal on the device.
+workstation. The first Raspberry Pi deployment ran the Discord community bot. A
+repeatable recovery rehearsal on the device remains open.
 
 ## Get involved
 
@@ -49,9 +50,11 @@ teachers, designers and community organizers. See the
   deployment overlays, access policies and the local recovery rehearsal.
 - [Command-line toolkit](https://github.com/scoifa/scoifactl) owns the
   independently built toolkit for provisioning and read-only inspection.
+- [Discord](https://github.com/scoifa/discord) owns Shaky Bot, Whacky Bot
+  and their member and operator documentation.
 - [Website](https://github.com/scoifa/website) contains the static site source.
 - [Workshops](https://github.com/scoifa/workshops) is for computing exercises students can run on their own machines.
-- [Services](https://github.com/scoifa/services) owns the Go applications,
-  application tests and container image builds.
+- [Services](https://github.com/scoifa/services) owns the status service and
+  experimental student utilities, their tests and container builds.
 - [Community](https://github.com/scoifa/.github) contains the shared policies
   and organization profile.
