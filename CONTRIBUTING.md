@@ -3,7 +3,8 @@
 Students of all experience levels are welcome. You can improve a runbook, test
 the website with a keyboard or screen reader, or propose a change to how we
 run the collective. Follow the [Code of Conduct](CODE_OF_CONDUCT.md) in all
-project spaces.
+project spaces. The [documentation hub](https://scoifa.github.io/website/docs/)
+links to the guides maintained by each repository.
 
 ## Find an issue
 
@@ -19,6 +20,7 @@ Each issue lists what to deliver, the expected effort and any requirements.
 | Web development | [Website issues](https://github.com/scoifa/website/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover the public site and publishing guide. [Services issues](https://github.com/scoifa/services/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover local experiments. |
 | Teaching | [Workshop issues](https://github.com/scoifa/workshops/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) welcome exercise writers and testers. |
 | Design | [Accessibility issues](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3Aaccessibility+-label%3Ablocked&type=issues) are a starting point for design and usability work. |
+| Discord tooling | Use the [Discord contributor guide](https://github.com/scoifa/discord/blob/main/CONTRIBUTING.md) to work on Shaky’s commands or Whacky’s guild provisioning with synthetic data. |
 | Community organizing | [Community issues](https://github.com/scoifa/.github/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover onboarding, pilots and handovers. |
 
 To propose new work, search for a related issue or pull request, then open an

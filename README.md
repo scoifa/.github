@@ -4,7 +4,8 @@ This repository holds the [organization profile](profile/README.md) and shared
 community policies for [SCOIFA](https://github.com/scoifa), an independent
 student-run open-source computing collective.
 
-Visit the [public site](https://scoifa.github.io/website/) or share a
+Visit the [public site](https://scoifa.github.io/website/) and its
+[documentation hub](https://scoifa.github.io/website/docs/), or share a
 [student computing need](https://github.com/scoifa/.github/issues/new?template=student-need.yml).
 
 ## Planning and operations
@@ -14,6 +15,8 @@ Visit the [public site](https://scoifa.github.io/website/) or share a
 - [Decisions](DECISIONS.md) records deployment and service choices.
 - [Maintainer handbook](docs/maintainers.md) covers recurring work,
   access and semester handover.
+- [Discord member guide](https://github.com/scoifa/discord/blob/main/docs/community.md)
+  covers workshops, competition teams, discovery and privacy commands.
 - [Hardware intake](docs/hardware.md) covers donations and retired devices.
 - [Codex tooling](docs/codex.md) records optional review tools and local hooks.
 - [Privacy](PRIVACY.md) and [security reporting](SECURITY.md) explain how

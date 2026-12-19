@@ -33,7 +33,10 @@ For a change spanning repositories, check cross-repository links against
 their default branches. For the foundation release, publish the infrastructure
 source recovery guide before the community handbook that links to it. After
 the website update deploys, open the public publishing guide, download the
-starter and open it offline.
+starter and open it offline. For a community launch, publish the
+[Discord runbooks](https://github.com/scoifa/discord/blob/main/README.md)
+before the website links to them. Once Pages is live, check the
+[documentation hub](https://scoifa.github.io/website/docs/) and its operator links.
 
 Run the repository’s checks and review changed workflows and lockfiles.
 Confirm that Actions references use complete commit SHAs from their upstream
@@ -69,7 +72,9 @@ provides the scanner from the pinned Nixpkgs revision.
    account. Have them recover a checkout from the
    [public source archive](https://github.com/scoifa/infra/blob/HEAD/docs/source-recovery.md)
    and locate the separately held records for private configuration, service
-   data and GitHub settings.
+   data and GitHub settings. For Discord, confirm who owns Shaky and Whacky,
+   where approved deployment records are held, and who can rehearse command
+   registration or provisioning in a disposable guild.
 4. Transfer custody of equipment and shared recovery material securely.
    Remove departing operators’ access and review any secrets or tokens
    they could access. Record completion and outstanding access changes.
