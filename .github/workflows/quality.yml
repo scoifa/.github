@@ -1,0 +1,41 @@
+name: Repository security checks
+
+on:
+  workflow_call:
+    inputs:
+      dependency-review:
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
+        with:
+          enable_kvm: false
+          set_as_trusted_user: false
+      - name: Check workflow security and shell scripts
+        run: |
+          packages=github:NixOS/nixpkgs/66c57d8321982360dbdfea29dc7815778ae28b97
+          nix shell "$packages#actionlint" "$packages#zizmor" "$packages#shellcheck" --command bash -euo pipefail -c '
+            actionlint -color
+            zizmor --offline --min-severity high .github/workflows
+            git ls-files -z -- "*.sh" | xargs -0 -r shellcheck -x
+          '
+  dependencies:
+    if: inputs.dependency-review && github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    continue-on-error: true
+    steps:
+      - uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
+        with:
+          fail-on-severity: high
