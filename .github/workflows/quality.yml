@@ -7,6 +7,11 @@ on:
         type: boolean
         default: false
 
+      go-modules:
+        description: JSON array of Go module directories to scan
+        type: string
+        default: '[]'
+
 permissions:
   contents: read
 
@@ -39,3 +44,26 @@ jobs:
       - uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
         with:
           fail-on-severity: high
+  go-vulnerabilities:
+    if: github.event_name == 'push' && inputs.go-modules != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    continue-on-error: true
+    strategy:
+      matrix:
+        module: ${{ fromJSON(inputs.go-modules) }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
+        with:
+          enable_kvm: false
+          set_as_trusted_user: false
+      - name: Report reachable Go vulnerabilities
+        working-directory: ${{ matrix.module }}
+        env:
+          GOTOOLCHAIN: local
+        run: |
+          packages=github:NixOS/nixpkgs/66c57d8321982360dbdfea29dc7815778ae28b97
+          nix shell "$packages#go" "$packages#govulncheck" --command govulncheck ./...
