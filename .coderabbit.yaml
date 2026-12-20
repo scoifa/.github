@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: en-US
+reviews:
+  profile: chill
+  auto_review:
+    enabled: false
+    auto_incremental_review: false
+    drafts: false
+  auto_approvals:
+    enabled: false
+  high_level_summary: false
+  path_instructions:
+  - path: '**/*'
+    instructions: Check whether governance and contribution instructions match the actual review
+      and deployment process. Check shared workflow permissions, credential handling, fork safety
+      and pinned dependencies. Report actionable findings with their consequences and relevant
+      tests. Skip stylistic preferences, broad rewrites and speculative abstractions.
