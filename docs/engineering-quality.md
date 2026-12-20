@@ -1,5 +1,8 @@
 # Engineering checks and review
 
+See the [rollout matrix](engineering-quality-rollout.md) for repository PRs,
+coverage baselines and remaining App setup.
+
 ## Open a pull request
 
 Run the checks in the repository README. Explain what changed and include the
@@ -34,7 +37,9 @@ Review and land the shared workflows and `renovate-base.json` in
 `scoifa/.github` before landing the consumer PRs. Reusable workflows are pinned
 to a full commit SHA. Review reusable workflow changes and check their
 permissions before updating the consuming pins. Each external Action pin
-records its upstream version in the workflow. The common linters come from a
+records its upstream version in the workflow. The shared checkout and Nix
+installer pins resolve to checkout v6.1.0 and install-nix-action v31.11.5.
+The common linters come from a
 pinned Nixpkgs revision. Keep repository-specific tests, restore rehearsals,
 architecture builds and deployments in the repository that owns them.
 
@@ -46,12 +51,14 @@ architecture builds and deployments in the repository that owns them.
 - **Dependency and Go checks.** Dependency Review reports high-severity
   dependency changes on eligible PRs, subject to dependency graph support.
   Govulncheck reports reachable findings from the public Go vulnerability
-  database on main-branch pushes, including each Services module. Both reports
+  database on main-branch pushes, including each Services module. The pinned
+  Go 1.26 scanner toolchain matches the current package builds. Both reports
   are advisory while maintainers verify the signal and supported manifests.
 - **Coverage.** PR tests save coverage for seven days as an Actions artifact.
   Codecov uploads on default-branch pushes through GitHub OIDC. The upload
-  uses no repository secret. The first upload must verify the installed
-  Codecov App recognizes the repository and the flag or flags appear.
+  uses no repository secret. The five repositories were visible but inactive
+  in Codecov at the rollout audit. Verify their App access and confirm
+  activation and the expected flags on the first successful upload.
   Services publishes `go-root` and `go-status-service` separately.
   Website publishes `python-tooling` for its Python validation and smoke
   tooling only. Coverage statuses are informational while baselines are
@@ -61,7 +68,9 @@ architecture builds and deployments in the repository that owns them.
   permission and GitHub repository settings access. Disable Sonar's automatic
   analysis for the selected project before enabling CI analysis. Store an
   analysis token in that repository's `SONAR_TOKEN` Actions secret, then set
-  the repository variable `SONAR_CI_ENABLED` to `true`. Check the first
+  the repository variable `SONAR_CI_ENABLED` to `true`. This opts into
+  default-branch coverage and replaces automatic PR analysis for that project.
+  Check the first
   default-branch scan and verify source and coverage scope in Sonar. If the
   App cannot see the repository or report its result, the organization owner
   should check its selected repositories and permissions. Fork PRs neither run
@@ -98,7 +107,9 @@ hash. Review both Services Go modules independently. Cluster's local
 `:dev` images and pinned source revision files in `integration/` remain
 operator-maintained unless Renovate explicitly extracts them.
 
-GitHub Actions updates must preserve full commit pinning. Check release notes
+When Website updates Python coverage, verify the hash of the selected PyPI
+wheel in `scripts/requirements-coverage.txt` and rerun the tests and XML
+export. GitHub Actions updates must preserve full commit pinning. Check release notes
 and the upstream tag-to-commit mapping before approving the PR. Review lockfile
 and container digest changes with the corresponding package or rehearsal.
 [Renovate Go manager](https://docs.renovatebot.com/modules/manager/gomod/)
