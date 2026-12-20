@@ -21,6 +21,7 @@ Each issue lists what to deliver, the expected effort and any requirements.
 | Teaching | [Workshop issues](https://github.com/scoifa/workshops/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) welcome exercise writers and testers. |
 | Design | [Accessibility issues](https://github.com/search?q=org%3Ascoifa+is%3Aissue+is%3Aopen+no%3Aassignee+label%3Aaccessibility+-label%3Ablocked&type=issues) are a starting point for design and usability work. |
 | Discord tooling | Use the [Discord contributor guide](https://github.com/scoifa/discord/blob/main/CONTRIBUTING.md) to work on Shaky’s commands or Whacky’s guild provisioning with synthetic data. |
+| Distributed computing | Browse [unassigned Compute issues](https://github.com/scoifa/compute/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) for Go, testing, and scheduling tasks. The [Compute contributor guide](https://github.com/scoifa/compute/blob/main/CONTRIBUTING.md) shows how to run two workers with synthetic data on one Linux machine. |
 | Community organizing | [Community issues](https://github.com/scoifa/.github/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Ablocked) cover onboarding, pilots and handovers. |
 
 To propose new work, search for a related issue or pull request, then open an
