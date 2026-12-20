@@ -1,0 +1,12 @@
+{
+  "projectName": ".github",
+  "projectOwner": "scoifa",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "files": [
+    "profile/README.md"
+  ],
+  "contributorsPerLine": 7,
+  "skipCi": false,
+  "contributors": []
+}

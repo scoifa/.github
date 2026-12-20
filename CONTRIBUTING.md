@@ -97,6 +97,9 @@ details out of public notes.
 4. Work through review feedback. For service or access changes, document
    ownership, deployment and rollback before asking for approval.
 
+See the [engineering checks and review guide](docs/engineering-quality.md) for
+reading CI results, requesting a bot review, and recognizing contributions.
+
 Keep credentials, private user data and private network details out of issues,
 pull requests and Git history. Use [private security reporting](SECURITY.md)
 for technical security concerns and the [Code of Conduct](CODE_OF_CONDUCT.md)

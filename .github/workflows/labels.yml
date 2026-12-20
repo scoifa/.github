@@ -1,0 +1,75 @@
+name: Pull request labels
+
+on:
+  workflow_call:
+
+permissions:
+  pull-requests: write
+
+jobs:
+  label:
+    if: github.event_name == 'pull_request_target'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    concurrency:
+      group: scoifa-labels-${{ github.event.pull_request.number }}
+      cancel-in-progress: true
+    steps:
+      - name: Label by size and changed paths
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const issue_number = context.payload.pull_request.number;
+            const repository = context.repo;
+            const pull = { ...repository, pull_number: issue_number };
+            const issue = { ...repository, issue_number };
+            const { data } = await github.rest.pulls.get(pull);
+            const lines = data.additions + data.deletions;
+            const sizes = [
+              [10, 'size: xs'], [50, 'size: s'], [200, 'size: m'],
+              [500, 'size: l'], [Infinity, 'size: xl'],
+            ];
+            const areas = {
+              'area: ci': /^(\.github\/|\.coderabbit\.yaml$|renovate.*\.json$|codecov\.yml$|sonar-project\.properties$)/,
+              'area: docs': /(^docs\/|^profile\/|\.md$)/i,
+              'area: infra': /(^deploy\/|^hosts\/|^modules\/|Dockerfile|\.nix$|^flake\.lock$)/,
+              'area: code': /\.(go|py|js|css|html)$/,
+            };
+            const wanted = [sizes.find(([limit]) => lines <= limit)[1]];
+            const source = { per_page: 100, ...pull };
+            for await (const { data: files } of github.paginate.iterator(github.rest.pulls.listFiles, source)) {
+              for (const [label, pattern] of Object.entries(areas)) {
+                if (!wanted.includes(label) && files.some(({ filename, previous_filename }) =>
+                  pattern.test(filename) || (previous_filename && pattern.test(previous_filename)))) {
+                  wanted.push(label);
+                }
+              }
+              if (wanted.length > Object.keys(areas).length) break;
+            }
+            const managed = new Set([...sizes.map(([, label]) => label), ...Object.keys(areas)]);
+            const existing = new Set(data.labels.map(({ name }) => name));
+            for (const name of wanted) {
+              if (existing.has(name)) continue;
+              try {
+                await github.rest.issues.getLabel({ ...repository, name });
+              } catch (error) {
+                if (error.status !== 404) throw error;
+                try {
+                  await github.rest.issues.createLabel({ ...repository, name,
+                    color: name.startsWith('size:') ? 'D4E7F5' : 'E5DBFA' });
+                } catch (duplicate) {
+                  if (duplicate.status !== 422) throw duplicate;
+                  await github.rest.issues.getLabel({ ...repository, name });
+                }
+              }
+              await github.rest.issues.addLabels({ ...issue, labels: [name] });
+            }
+            for (const name of existing) {
+              if (managed.has(name) && !wanted.includes(name)) {
+                try {
+                  await github.rest.issues.removeLabel({ ...issue, name });
+                } catch (error) {
+                  if (error.status !== 404) throw error;
+                }
+              }
+            }
