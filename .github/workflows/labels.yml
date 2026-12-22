@@ -8,22 +8,40 @@ permissions:
 
 jobs:
   label:
-    if: github.event_name == 'pull_request_target'
+    if: github.event_name == 'workflow_run' && github.event.workflow_run.event == 'pull_request'
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     concurrency:
-      group: scoifa-labels-${{ github.event.pull_request.number }}
+      group: scoifa-labels-${{ github.event.workflow_run.head_repository.id }}-${{ github.event.workflow_run.head_branch }}
       cancel-in-progress: true
     steps:
       - name: Label by size and changed paths
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
-            const issue_number = context.payload.pull_request.number;
             const repository = context.repo;
+            const run = context.payload.workflow_run;
+            if (!run.head_repository || !run.head_branch) return;
+
+            // Fork runs may have an empty pull_requests array. Resolve the head
+            // through GitHub and skip branches targeting multiple open PRs.
+            const { data: candidates } = await github.rest.pulls.list({
+              ...repository, state: 'open', per_page: 2,
+              head: `${run.head_repository.owner.login}:${run.head_branch}`,
+            });
+            if (candidates.length !== 1) {
+              core.info('No unique open pull request for this branch.');
+              return;
+            }
+            const issue_number = candidates[0].number;
             const pull = { ...repository, pull_number: issue_number };
             const issue = { ...repository, issue_number };
             const { data } = await github.rest.pulls.get(pull);
+            if (data.state !== 'open' || data.head.repo?.id !== run.head_repository.id ||
+                data.head.ref !== run.head_branch || data.head.sha !== run.head_sha) {
+              core.info('The pull request no longer matches this run.');
+              return;
+            }
             const lines = data.additions + data.deletions;
             const sizes = [
               [10, 'size: xs'], [50, 'size: s'], [200, 'size: m'],

@@ -2,12 +2,14 @@ name: Triage pull requests
 
 # This workflow handles GitHub metadata only. Never check out the PR or execute its code here.
 on:
-  pull_request_target: # zizmor: ignore[dangerous-triggers] Metadata only via the pinned reusable workflow.
-    types: [opened, reopened, synchronize, ready_for_review]
+  workflow_run: # zizmor: ignore[dangerous-triggers] Metadata only, no checkout, cache or artifacts.
+    workflows: [Engineering quality]
+    types: [requested]
 
 permissions:
   pull-requests: write
 
 jobs:
   triage:
+    if: github.event.workflow_run.event == 'pull_request'
     uses: ./.github/workflows/labels.yml

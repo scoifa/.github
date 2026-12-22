@@ -28,8 +28,18 @@ a public leaderboard. [All Contributors types](https://allcontributors.org/en/em
 
 Size and area labels are generated from the changed paths and changed line
 count. Repository labels such as readiness, assignee, and reviewer are managed
-separately. The labeling workflow has metadata write access and never checks out
-or runs a pull request's code.
+separately. The **Triage pull requests** workflow starts when GitHub requests
+an **Engineering quality** run for a PR. It uses the default branch workflow
+and reads only GitHub metadata. It skips closed or outdated requests and
+branches with more than one open PR. It never checks out code, reads a cache
+or downloads artifacts. Keep the trigger in sync if you rename the quality
+workflow.
+
+To verify a caller update, open a subsequent PR and compare its changed paths
+and line counts to the size and area labels. Check the triage run in Actions
+on the default branch. The run that opens the caller update still uses the
+previous version. Keep [GitHub's default event policy](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target)
+in place.
 
 ## Maintain the checks
 
