@@ -1,0 +1,60 @@
+name: Workshop proposal
+description: Suggest a hands-on exercise or a live workshop for students.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This proposal is public. Use fictional examples and leave out names,
+        contact details, participant lists, credentials and private coursework.
+        Check the [workshop collection](https://github.com/scoifa/workshops)
+        for an exercise you could build on.
+  - type: dropdown
+    id: format
+    attributes:
+      label: How would students take part?
+      options:
+        - Self-paced exercise
+        - Proposed live session
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What will learners be able to do by the end?
+      placeholder: Restore a sample database and check the recovered rows.
+    validations:
+      required: true
+  - type: input
+    id: audience
+    attributes:
+      label: Who is this for?
+      description: Describe experience or interests in general terms.
+    validations:
+      required: true
+  - type: textarea
+    id: prerequisites
+    attributes:
+      label: What should learners have or know before starting?
+      description: Include tools, equipment, prior skills and any account or network needs.
+    validations:
+      required: true
+  - type: input
+    id: duration
+    attributes:
+      label: How long should it take, including setup and cleanup?
+      placeholder: 30 minutes
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: How can someone test the exercise?
+      description: Give one task, the expected result and a way to clean up.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Maintainers can link the [workshop task](https://github.com/scoifa/workshops/issues)
+        for writing and testing the exercise. Keep live session planning here until
+        a facilitator and the format are confirmed.

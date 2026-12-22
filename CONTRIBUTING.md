@@ -29,6 +29,13 @@ issue in the [repository that owns the work](profile/README.md#get-involved).
 Describe the problem, the smallest useful change, and how to verify it. For a
 student computing need, use the [student needs form](https://github.com/scoifa/.github/issues/new?template=student-need.yml).
 
+To suggest a hands-on session, use the
+[workshop proposal form](https://github.com/scoifa/.github/issues/new?template=workshop-proposal.yml).
+Keep live session planning in the proposal and link any writing or testing
+task in [Workshops](https://github.com/scoifa/workshops/blob/main/CONTRIBUTING.md).
+When changing teams, leave a [project handover worksheet](docs/project-handover.md)
+so the next contributor can reproduce your work.
+
 ## Claim or release a task
 
 1. Read the issue and its latest comments. Look for an existing claim, an
